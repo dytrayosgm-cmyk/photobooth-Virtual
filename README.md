@@ -2,6 +2,20 @@
 
 Aplikasi photobooth virtual jarak jauh (LDR) bertema **Retro Digicam 2000s / Y2K Cyber Studio**. Dilengkapi panggilan video peer-to-peer (WebRTC), sinkronisasi hitung mundur dan shutter (Socket.io), audio efek shutter mechanical & flash visual, canvas editor photostrip kustom, dan ekspor PNG resolusi tinggi langsung di browser.
 
+## Teknologi
+
+- **Client:** React, Vite, Tailwind CSS, PeerJS, Socket.io Client, Lucide React
+- **Server:** Node.js, Express, Socket.io, PeerServer
+- **Browser API:** WebRTC, Canvas, Web Audio API
+- **Deployment:** Vercel untuk frontend dan Render untuk signaling server
+
+## Sorotan teknis
+
+- Video call peer-to-peer dengan room privat dan sinkronisasi shutter dua perangkat.
+- Rendering photostrip sepenuhnya di browser, sehingga foto tidak disimpan di server.
+- Editor canvas dengan filter, frame, stiker yang dapat digeser, dan export PNG.
+- Mode solo untuk pengujian tanpa perangkat kedua.
+
 ---
 
 ## Fitur Utama
